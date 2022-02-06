@@ -9,5 +9,6 @@ ID | Requirement | Priority | Comment
 5 | Users should be able to track workouts | High | None
 6 | User should be able to see workout data | High | None 
 7 | Users Should be able to edit workouts and workout lists | High | None
-8 | Users should be able to delete workouts lists and workouts | Medium | None
+8 | Users should be able to delete workout lists and workouts | Medium | None
 9 | Users should be able to share workout lists and workout data | Medium | None
+10 | Users should be able to add notes to workouts and workout lists | low | None
